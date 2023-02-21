@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Notes Feature 1
+## Notes
 
 ### Create Note
 
@@ -67,33 +67,6 @@
   * When I'm on the the /plants/:plantId
     * I can click "Delete" to permanently delete a Plant Product I have posted.
 
-## Sketchpad Feature 2
-
-### Create Sketchpad
-* As a logged in user, I want to be able to post new comments and reviews on a product listing.
-  * When I'm on the `/home` page:
-    * I can write on the sketchpad
-
-### View Sketchpad
-
-* As a logged in user, I want to be able to view my sketchpad
-  * When I'm on the `/home` page:
-    *I can view the content of a sketchpad
-
-
-### Updating Notebooks
-
-* As a logged in user, I want to be able to edit my notebooks by clicking on the sketchpad.
-  * When I'm on the /homepage:
-    * I can click on the sketchpad to make permanent changes to sketchpad.
-
-### Deleting Sketchpad
-
-* As a logged in user, I want to be able to delete my sketchpad by removing content within the sketchpad.
-  * When I'm on the the /home
-    * Remove content within the sketchpad by clicking clear sketchpad.
-
-
 ## Notebooks 
 
 ### Create Notebooks
@@ -108,7 +81,6 @@
   * When I'm on the `/notebook/:notebookId` page:
     *I can view the content of a notebook
 
-
 ### Updating Notebooks
 
 * As a logged in user, I want to be able to edit my notebooks by clicking an Edit button.
@@ -120,4 +92,29 @@
 * As a logged in user, I want to be able to delete my notebooks by clicking a Delete button.
   * When I'm on the the /notebook/:notebookId
     * I can click "Delete" to permanently delete a notebook I have made.
+
+## Sketchpad
+
+### Create Sketchpad
+* As a logged in user, I want to be able to post new comments and reviews on a product listing.
+  * When I'm on the `/home` page:
+    * I can write on the sketchpad
+
+### View Sketchpad
+
+* As a logged in user, I want to be able to view my sketchpad
+  * When I'm on the `/home` page:
+    *I can view the content of a sketchpad
+
+### Updating Sketchpad
+
+* As a logged in user, I want to be able to edit my notebooks by clicking on the sketchpad.
+  * When I'm on the /homepage:
+    * I can click on the sketchpad to make permanent changes to sketchpad.
+
+### Deleting Sketchpad
+
+* As a logged in user, I want to be able to delete my sketchpad by removing content within the sketchpad.
+  * When I'm on the the /home
+    * Remove content within the sketchpad by clicking clear sketchpad.
 
