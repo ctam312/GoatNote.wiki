@@ -6,9 +6,9 @@ GoatNote, a EverNote clone, is a website for users to create and organize their 
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like reviewing and creating a product).
-* Logged in users are directed to their profile page which displays their products.
-* Logged out users are directed to a page displaying several recent products.
+* Users can't use certain features without logging in.
+* Logged in users are directed to their home page which displays their notes.
+* Logged out users are directed to a splash page.
 
 ## 2. GoatNote Notes
 
