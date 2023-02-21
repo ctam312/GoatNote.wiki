@@ -13,6 +13,7 @@ GoatNote, a EverNote clone, is a website for users to create and organize their 
 ## 2. GoatNote Notes
 
 * Logged in users can create notes.
+* Logged in users can view their recent notes.
 * Logged in users can edit and delete their notes.
 
 ## 3. GoatNote Notebooks
@@ -21,9 +22,10 @@ GoatNote, a EverNote clone, is a website for users to create and organize their 
 * Logged in users can edit their notebooks.
 * Logged in users can delete their notebooks.
 
-## 4. GoatNote Sketchpad
+## 4. GoatNote Scratchpad
 
 * Logged in users can add to sketchpad.
+* Logged in users can view their sketchpad.
 * Logged in users can edit their sketchpad.
 * Logged in users can delete their sketchpad content. 
 
