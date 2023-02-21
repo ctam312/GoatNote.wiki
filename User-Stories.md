@@ -18,7 +18,7 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -56,27 +56,27 @@
 
 ### Updating Notes
 
-* As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
+* As a logged in user, I want to be able to edit my notes by clicking an Edit button.
   * When I'm on the /notes/noteId
     * I can click "Edit" to make permanent changes to notes I have made.
       * So that I can fix any errors in my notes.
 
 ### Deleting Notes
 
-* As a logged in user, I want to be able to delete my note by clicking a Delete button associated with the Plant.
+* As a logged in user, I want to be able to delete my note by clicking a Delete button.
   * When I'm on the the /notes/noteId
     * I can click "Delete" to permanently delete a note I have posted.
 
 ## Notebooks 
 
 ### Create Notebooks
-* As a logged in user, I want to be able to post new comments and reviews on a product listing.
+* As a logged in user, I want to be able to create new notebooks.
   * When I'm on the `/notebook/:notebookId` page:
     * I can write and submit a new comments and/or review.
 
 ### View Notebooks
 
-* As a logged in user, I want to be able to view a selection of the most recent Plants and its associated Comments/Reviews.
+* As a logged in user, I want to be able to view a selection of the most recent notebooks.
   * When I'm on the `/notebook/:notebookId` page:
     *I can view the content of a notebook
 
@@ -92,28 +92,28 @@
   * When I'm on the the /notebook/:notebookId
     * I can click "Delete" to permanently delete a notebook I have made.
 
-## Sketchpad
+## Scratchpad
 
-### Create Sketchpad
-* As a logged in user, I want to be able to post new comments and reviews on a product listing.
+### Create Scratchpad
+* As a logged in user, I want to be able write on the scratchpad.
   * When I'm on the `/home` page:
-    * I can write on the sketchpad
+    * I can write on the Scratchpad
 
-### View Sketchpad
+### View Scratchpad
 
-* As a logged in user, I want to be able to view my sketchpad
+* As a logged in user, I want to be able to view my Scratchpad.
   * When I'm on the `/home` page:
-    *I can view the content of a sketchpad
+    *I can view the content of a Scratchpad
 
-### Updating Sketchpad
+### Updating Scratchpad
 
-* As a logged in user, I want to be able to edit my notebooks by clicking on the sketchpad.
+* As a logged in user, I want to be able to edit my scratchpad by clicking on the Scratchpad.
   * When I'm on the /homepage:
-    * I can click on the sketchpad to make permanent changes to sketchpad.
+    * I can click on the Scratchpad to make permanent changes to Scratchpad.
 
-### Deleting Sketchpad
+### Deleting Scratchpad
 
-* As a logged in user, I want to be able to delete my sketchpad by removing content within the sketchpad.
+* As a logged in user, I want to be able to delete my Scratchpad by removing content within the Scratchpad.
   * When I'm on the the /home
-    * Remove content within the sketchpad by clicking clear sketchpad.
+    * Remove content within the Scratchpad by clicking clear Scratchpad.
 
