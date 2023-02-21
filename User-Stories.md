@@ -42,9 +42,9 @@
 
 ### Create Note
 
-* As a logged in user, I want to be able to post new Product Listing.
+* As a logged in user, I want to be able to create new note.
   * When I'm on the `/home` page:
-    * I can write and submit a new Plant.
+    * I can write a new note.
 
 ### Viewing Notes
 
@@ -59,13 +59,13 @@
 * As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
   * When I'm on the /notes/noteId
     * I can click "Edit" to make permanent changes to notes I have made.
-      * So that I can fix any errors I make in my Plant Listing.
+      * So that I can fix any errors in my notes.
 
 ### Deleting Notes
 
-* As a logged in user, I want to be able to delete my Plant Product by clicking a Delete button associated with the Plant.
-  * When I'm on the the /plants/:plantId
-    * I can click "Delete" to permanently delete a Plant Product I have posted.
+* As a logged in user, I want to be able to delete my note by clicking a Delete button associated with the Plant.
+  * When I'm on the the /notes/noteId
+    * I can click "Delete" to permanently delete a note I have posted.
 
 ## Notebooks 
 
@@ -73,7 +73,6 @@
 * As a logged in user, I want to be able to post new comments and reviews on a product listing.
   * When I'm on the `/notebook/:notebookId` page:
     * I can write and submit a new comments and/or review.
-    * URL: /plants/:plantId/review
 
 ### View Notebooks
 
