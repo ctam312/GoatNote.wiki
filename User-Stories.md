@@ -56,7 +56,7 @@
 
 ### Updating Notes
 
-* As a logged in user, I want to be able to edit my notes by clicking an Edit button.
+* As a logged in user, I want to be able to edit my notes by clicking on the note.
   * When I'm on the /notes/noteId
     * I can click "Edit" to make permanent changes to notes I have made.
       * So that I can fix any errors in my notes.
