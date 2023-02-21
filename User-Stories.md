@@ -38,27 +38,27 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Note (full CRUD)
+## Notes Feature 1
 
 ### Create Note
 
 * As a logged in user, I want to be able to post new Product Listing.
-  * When I'm on the `/plants` page:
+  * When I'm on the `/home` page:
     * I can write and submit a new Plant.
 
 ### Viewing Notes
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Plants.
-  * When I'm on the `/plants` page:
-* As a logged in _or_ logged out user, I want to be able to view a Plant.
-  * When I'm on the `/plants/:plantId` page:
-    * I can view the content of the Plant
+* As a logged in user, I want to be able to view a selection of the most recent notes.
+  * When I'm on the `/home` page:
+* As a logged in _or_ logged out user, I want to be able to view a note.
+  * When I'm on the `/home/noteId` page:
+    * I can view the content of the note
 
 ### Updating Notes
 
 * As a logged in user, I want to be able to edit my Plant Product by clicking an Edit button.
-  * When I'm on the /plants/:plantId
-    * I can click "Edit" to make permanent changes to Plant Products I have posted.
+  * When I'm on the /notes/noteId
+    * I can click "Edit" to make permanent changes to notes I have made.
       * So that I can fix any errors I make in my Plant Listing.
 
 ### Deleting Notes
@@ -67,8 +67,34 @@
   * When I'm on the the /plants/:plantId
     * I can click "Delete" to permanently delete a Plant Product I have posted.
 
+## Sketchpad Feature 2
 
-## Notebooks (full CRUD)
+### Create Sketchpad
+* As a logged in user, I want to be able to post new comments and reviews on a product listing.
+  * When I'm on the `/home` page:
+    * I can write on the sketchpad
+
+### View Sketchpad
+
+* As a logged in user, I want to be able to view my sketchpad
+  * When I'm on the `/home` page:
+    *I can view the content of a sketchpad
+
+
+### Updating Notebooks
+
+* As a logged in user, I want to be able to edit my notebooks by clicking on the sketchpad.
+  * When I'm on the /homepage:
+    * I can click on the sketchpad to make permanent changes to sketchpad.
+
+### Deleting Sketchpad
+
+* As a logged in user, I want to be able to delete my sketchpad by removing content within the sketchpad.
+  * When I'm on the the /home
+    * Remove content within the sketchpad by clicking clear sketchpad.
+
+
+## Notebooks 
 
 ### Create Notebooks
 * As a logged in user, I want to be able to post new comments and reviews on a product listing.
