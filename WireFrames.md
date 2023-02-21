@@ -10,8 +10,5 @@
 # Home page:
 <img width="1032" alt="Screenshot 2023-02-21 at 4 58 17 PM" src="https://user-images.githubusercontent.com/90665180/220468031-9eec6ecb-4942-493f-a0a3-3b08f1e9587c.png">
 
-# Notebook page:
-<img width="1030" alt="Screenshot 2023-02-21 at 4 38 18 PM" src="https://user-images.githubusercontent.com/90665180/220465544-af5ab3a9-7520-41d1-966d-93841fef10d7.png">
-
 # Tasks page:
 <img width="1023" alt="Screenshot 2023-02-21 at 11 49 45 AM" src="https://user-images.githubusercontent.com/90665180/220409563-aeda6b98-2bfc-4b69-9229-09b2f7a9764e.png">
