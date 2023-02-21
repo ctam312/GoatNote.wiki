@@ -31,3 +31,7 @@ GoatNote, a EverNote clone, is a website for users to create and organize their 
 * Logged in users can view tasks they've created
 * Logged in users can edit tasks.
 * Logged in users can remove tasks.
+
+## Bonus Features:
+* AWS Upload
+* Dark Mode / Theme Changes
