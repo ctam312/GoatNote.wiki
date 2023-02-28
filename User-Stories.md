@@ -44,14 +44,14 @@
 
 * As a logged in user, I want to be able to create new note.
   * When I'm on the `/home` page:
-    * I can write a new note.
+    * I can create a new note.
 
 ### Viewing Notes
 
 * As a logged in user, I want to be able to view a selection of the most recent notes.
   * When I'm on the `/home` page:
-* As a logged in _or_ logged out user, I want to be able to view a note.
-  * When I'm on the `/home/noteId` page:
+* As a logged in user, I want to be able to view a note.
+  * When I'm on the `/notes/noteId` page:
     * I can view the content of the note
 
 ### Updating Notes
