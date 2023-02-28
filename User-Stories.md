@@ -71,20 +71,21 @@
 
 ### Create Notebooks
 * As a logged in user, I want to be able to create new notebooks.
-  * When I'm on the `/notebook/:notebookId` page:
-    * I can write and submit a new comments and/or review.
+  * When I'm on the `/notebooks` page:
+    * I can create a new notebook and view my notebooks.
 
 ### View Notebooks
 
 * As a logged in user, I want to be able to view a selection of the most recent notebooks.
   * When I'm on the `/notebook/:notebookId` page:
-    *I can view the content of a notebook
+    * I can view the content of a notebook
+    * I can click on a note within the notebook to be redirected to that specific note page.
 
 ### Updating Notebooks
 
 * As a logged in user, I want to be able to edit my notebooks by clicking an Edit button.
-  * When I'm on the /notebook/:notebookId page:
-    * I can click "Edit" to make permanent changes to notebooks I have made.
+  * When I'm on the /notebooks page:
+    * I can click "Edit" to change the title of my notebook.
 
 ### Deleting Notebooks
 
